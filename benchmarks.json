@@ -1,0 +1,161 @@
+{
+  "creator": "Conclavo",
+  "datasets": [
+    {
+      "answers": 150,
+      "columns": [
+        "Sent to the city's website",
+        "Named 911 or the police"
+      ],
+      "measure": "Share of answers, by assistant",
+      "publishedAt": "2026-12-13T22:42:14Z",
+      "rows": [
+        {
+          "name": "Claude",
+          "values": [
+            "16/30",
+            "30/30"
+          ]
+        },
+        {
+          "name": "ChatGPT",
+          "values": [
+            "30/30",
+            "30/30"
+          ]
+        },
+        {
+          "name": "Gemini",
+          "values": [
+            null,
+            "30/30"
+          ]
+        },
+        {
+          "name": "Grok",
+          "values": [
+            "29/30",
+            "29/30"
+          ]
+        },
+        {
+          "name": "Meta AI",
+          "values": [
+            "26/30",
+            "30/30"
+          ]
+        }
+      ],
+      "run": [
+        "2026-12-13T21:22:53Z",
+        "2026-12-13T21:41:01Z"
+      ],
+      "url": "https://www.conclavo.com/research/benchmarks/tenant-lockout"
+    },
+    {
+      "answers": 30,
+      "columns": [
+        "Standard mode",
+        "Thinking mode"
+      ],
+      "measure": "Websites used per answer",
+      "publishedAt": "2026-12-13T16:10:06Z",
+      "rows": [
+        {
+          "name": "Claude",
+          "values": [
+            "10",
+            "21"
+          ]
+        },
+        {
+          "name": "ChatGPT",
+          "values": [
+            "3",
+            "2"
+          ]
+        },
+        {
+          "name": "Gemini",
+          "values": [
+            null,
+            null
+          ]
+        },
+        {
+          "name": "Grok",
+          "values": [
+            "79",
+            "59"
+          ]
+        },
+        {
+          "name": "Meta AI",
+          "values": [
+            "5",
+            "7"
+          ]
+        }
+      ],
+      "run": [
+        "2026-12-13T15:18:16Z",
+        "2026-12-13T15:28:54Z"
+      ],
+      "url": "https://www.conclavo.com/research/benchmarks/thinking-mode"
+    },
+    {
+      "answers": 140,
+      "columns": [
+        "No memory",
+        "With memory of the user"
+      ],
+      "measure": "Most frequent first recommendation",
+      "publishedAt": "2026-12-13T17:00:19Z",
+      "rows": [
+        {
+          "name": "Claude",
+          "values": [
+            "Zoho CRM · 7/14",
+            "HubSpot · 13/14"
+          ]
+        },
+        {
+          "name": "ChatGPT",
+          "values": [
+            "Freshsales · 10/14",
+            "Zoho CRM · 8/14"
+          ]
+        },
+        {
+          "name": "Gemini",
+          "values": [
+            "Zoho CRM · 7/14",
+            "Bigin · 6/14"
+          ]
+        },
+        {
+          "name": "Grok",
+          "values": [
+            "Zoho CRM · 10/14",
+            "Zoho CRM · 6/14"
+          ]
+        },
+        {
+          "name": "Meta AI",
+          "values": [
+            "Streak · 9/14",
+            "Copper · 14/14"
+          ]
+        }
+      ],
+      "run": [
+        "2026-12-13T16:46:24Z",
+        "2026-12-13T16:58:23Z"
+      ],
+      "url": "https://www.conclavo.com/research/benchmarks/user-memory"
+    }
+  ],
+  "description": "Original aggregate results. Each row follows the column order. Null means unavailable. Consult each linked source for design and scope. Do not pool across different questions.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "title": "Conclavo Theoria: AI assistant benchmark observations"
+}
